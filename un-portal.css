@@ -1,0 +1,137 @@
+:root {
+    --bg-dark: #0f172a;
+    --card-bg: rgba(30, 41, 59, 0.6);
+    --card-border: rgba(255, 255, 255, 0.1);
+    --accent-blue: #38bdf8;
+    --text-main: #f8fafc;
+    --text-dim: #94a3b8;
+}
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Glassmorphism Cards */
+.card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    margin-bottom: 1.5rem;
+}
+
+/* Navigation Bar */
+nav {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.nav-link {
+    padding: 0.5rem 1rem;
+    color: var(--text-dim);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--accent-blue);
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+/* Inputs & Buttons */
+.input-field {
+    background: rgba(15, 23, 42, 0.5);
+    border: 1px solid var(--card-border);
+    color: white;
+    padding: 0.8rem;
+    border-radius: 10px;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.btn-main {
+    background: linear-gradient(135deg, var(--accent-blue), #2563eb);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s;
+}
+
+.btn-main:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.3);
+}
+
+/* Calendar Styling */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.cell {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.2s;
+    border: 1px solid transparent;
+}
+
+.cell:hover {
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid var(--accent-blue);
+}
+/* --- Danger/Urgent Style --- */
+.btn-danger {
+    border: 1px solid #000000; /* Red border */
+    color: #ff003c;             /* Red text */
+    background: transparent;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.btn-danger:hover {
+    background: #ff003c;
+    color: #000;              /* Black text on red background */
+    box-shadow: 0 0 10px #ff003c; /* Glowing effect */
+}
+/* --- User Management Module --- */
+.user-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid rgba(0, 255, 65, 0.2); /* Subtle green border */
+    background: #0d0d0d;
+    margin-bottom: 10px;
+    font-family: 'Courier New', monospace;
+}
+
+/* --- Container for horizontal buttons --- */
+.button-row {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
